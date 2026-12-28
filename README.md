@@ -40,6 +40,14 @@ It ships as separate builds for **Cafe Bazaar** and **Myket**.
 | **Battery ring** | **Battery bars** | **Stacked clock** |
 | <img src="assets/widget-battery_1.png" width="240" /> | <img src="assets/widget-battery_10.png" width="240" /> | <img src="assets/widget-stacked_clock.png" width="240" /> |
 
+## Store screenshots
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="assets/screenshot-01.png" width="240" /> | <img src="assets/screenshot-02.png" width="240" /> | <img src="assets/screenshot-03.png" width="240" /> |
+| <img src="assets/screenshot-04.png" width="240" /> | <img src="assets/screenshot-05.png" width="240" /> | <img src="assets/screenshot-06.png" width="240" /> |
+
+
 ## Customization
 
 - **Numerals:** Persian or Latin digits
